@@ -1,292 +1,261 @@
-# 📊 Regional Sales Analytics – End-to-End Business Intelligence Project
+# 📊 Enterprise Insurance Analytics Dashboard | Power BI
 
-## 📌 Project Overview
-This project delivers an **end-to-end sales analytics solution** using **Python, PostgreSQL (SQL), and Power BI** to analyze **multi-year U.S. regional sales data**.  
-It focuses on solving **real-world business problems** related to revenue performance, profitability, customer concentration risk, channel efficiency, and seasonality.
+## 🔍 Executive Summary
 
-The project is designed to reflect **industry-grade analytics workflows** commonly used in **data analyst, business analyst, and analytics engineer roles**.
+This project delivers an **enterprise-grade Insurance Analytics solution** built using **Microsoft Power BI**, designed to address **real-world insurance business challenges** across finance, sales, operations, and executive leadership.
 
----
+By integrating **multi-source insurance datasets** into a **star-schema data model**, applying **advanced DAX-based financial intelligence**, and delivering **interactive, executive-ready dashboards**, this solution enables stakeholders to make **data-driven decisions** around policy performance, investment returns, customer value, premium inflows, and organizational accountability.
 
-## 🎯 Business Problem Statement
-Organizations often struggle with:
-- Uneven revenue and profit performance across regions
-- Limited visibility into **true profit drivers**
-- Over-dependence on specific customers or channels
-- Poor understanding of seasonal demand patterns
-- Difficulty tracking **budget vs actual performance**
-
-This project addresses these challenges by transforming raw sales data into **actionable, decision-ready insights**.
+> **Outcome:** A scalable Business Intelligence system that transforms raw insurance data into **actionable business insights**.
 
 ---
 
-## 🎯 Project Objectives
-- Perform structured **Exploratory Data Analysis (EDA)**
-- Identify **growth opportunities and risk areas**
-- Measure **profitability and efficiency**
-- Support **data-driven strategic decisions**
-- Demonstrate strong proficiency in **Python, SQL, and BI tools**
-- Present insights in a **clear, business-focused manner**
+## 🚨 Business Problems Solved
+
+### 1️⃣ Fragmented Insurance Data & Lack of a Single Source of Truth
+Insurance data is often scattered across policy, customer, sales, and management systems, limiting holistic visibility.
+
+**✔ Solution:**  
+Designed a **centralized star-schema model** combining 7 datasets to deliver a unified, enterprise-wide analytical view.
 
 ---
 
-## 🛠️ Tech Stack (ATS-Optimized)
+### 2️⃣ Limited Visibility into Policy Investment Performance
+Stakeholders lack clarity on:
+- Long-term investment value
+- Policy maturity outcomes
+- Return on investment across tenures
 
-### 🔹 Programming & Analysis
-- **Python** (Pandas, NumPy, Matplotlib, Seaborn)
+**✔ Solution:**  
+Implemented **financial intelligence metrics** such as:
+- Maturity Amount (rule-based)
+- Annualized ROI
+- CAGR
+- Profit / Gain
 
-### 🔹 Databases & Querying
-- **PostgreSQL**
-- **pgAdmin**
-- Advanced SQL (CTEs, Window Functions, Aggregations)
-
-### 🔹 Visualization & Reporting
-- **Power BI**
-
-### 🔹 Version Control
-- **Git**
-- **GitHub**
+These metrics enable **fair comparison across policy types and durations**.
 
 ---
 
-## 🔄 Project Workflow
+### 3️⃣ Inefficient Premium Tracking & Cash Flow Forecasting
+Organizations struggle to distinguish between:
+- Premiums already collected
+- Outstanding premium obligations
+- Future payment timelines
 
-### 1️⃣ Data Preparation (Python)
-- Merged multiple datasets (sales, customers, products, regions, budgets)
-- Cleaned and standardized data
-- Engineered key metrics:
-  - **Revenue**
-  - **Profit**
-  - **Profit Margin (%)**
-  - Time-based features (month, year)
-- Validated data integrity (no missing or duplicate records)
-
-### 2️⃣ Exploratory Data Analysis (EDA)
-- Identified trends, distributions, and outliers
-- Analyzed:
-  - Seasonality
-  - Product concentration
-  - Channel contribution
-  - Regional performance
-  - Customer segmentation
-
-### 3️⃣ Advanced SQL Business Analysis
-- Imported cleaned dataset into PostgreSQL
-- Solved **15 real-world business problems using SQL**
-- Applied:
-  - CTEs
-  - Window functions
-  - Ranking & percentiles
-  - Statistical functions
-
-### 4️⃣ Power BI Dashboard
-- Built interactive dashboards for stakeholder self-service
-- Enabled slicing by:
-  - Time
-  - Product
-  - Region
-  - Channel
-- Highlighted KPIs, trends, and insights visually
+**✔ Solution:**  
+Built **dynamic premium lifecycle analytics** separating:
+- Total Premium Amount
+- Total Premium Paid
+- Total Premium Payable
+- Time-based payment buckets
 
 ---
 
-## 🗄️ SQL-Based Business Problems Solved
+### 4️⃣ Weak Accountability Across Sales & Management Hierarchy
+Measuring performance across agents, regions, and zones is often manual and inconsistent.
 
-The SQL component focuses on **decision-oriented analytics**, not basic querying.
-
-### 🔍 Key Business Questions Addressed:
-- Regional **profit efficiency** analysis
-- **Margin leakage** detection across channels
-- **Pareto (80/20) analysis** for product optimization
-- Identification of **high-revenue, low-margin SKUs**
-- **Customer concentration risk** analysis
-- Seasonal **revenue volatility** measurement
-- **Budget vs actual** performance comparison
-- Detection of **channel dependency risks**
-- Order value **segmentation analysis**
-- Pricing vs volume **revenue driver analysis**
-- Creation of **low-margin alert logic**
-- Geographic **profit hotspot identification**
-
-📌 These analyses help businesses:
-- Improve pricing strategies
-- Optimize product portfolios
-- Reduce dependency risk
-- Increase overall profitability
+**✔ Solution:**  
+Introduced **hierarchical sales analytics** enabling drill-down analysis across:
+- Sales Agent
+- Regional Manager
+- Zonal Manager
 
 ---
 
-## 📊 Power BI Dashboard Highlights
-- Revenue & profit trend analysis
-- Top-performing products and customers
-- Channel-wise contribution
-- Regional performance maps
-- Scenario-based revenue views
+## 🌍 Real-World Business Impact
 
-Designed for **non-technical stakeholders** to explore insights independently.
-
----
-
-## 📈 Key Findings
-- Revenue shows strong **seasonal patterns**
-- A small group of products contributes a large share of revenue
-- Wholesale dominates volume, while Export leads in margins
-- Certain customers generate high revenue but lower margins
-- Profitability is more influenced by **pricing than quantity**
+- 📈 **Improved strategic decision-making** using ROI-driven policy insights  
+- 💰 **Enhanced financial forecasting** for maturity payouts and liabilities  
+- 🧭 **Clear sales accountability** across organizational hierarchy  
+- ⚙️ **Operational efficiency** via automated refresh-ready modeling  
+- 🧠 **Executive-ready dashboards** for leadership reporting  
 
 ---
 
-## 📌 Business Recommendations
-- Launch targeted promotions during low-demand periods
-- Focus investment on high-impact SKUs
-- Re-evaluate pricing for low-margin products
-- Diversify customer and channel dependencies
-- Strengthen regional strategies based on top-performing states
+## 🧱 Solution Architecture
+
+### 🔹 Data Modeling Approach
+- **Star Schema Architecture**
+- **1 Fact Table + 6 Dimension Tables**
+- Optimized for **performance, scalability, and analytical clarity**
+
+📷 *Data Model Diagram*  
+![Data Model](https://github.com/your-username/your-repo/blob/main/images/data_model.png)
 
 ---
 
-## ✅ Project Impact
-- Demonstrates **real-world analytics problem-solving**
-- Combines **technical depth with business reasoning**
-- Suitable for roles such as:
-  - Data Analyst
-  - Business Analyst
-  - Analytics Engineer
-  - Junior Data Scientist
+## 🗂️ Dataset Overview (Detailed)
+
+### 🧾 Fact Table
+
+#### `FCT_Insurance_Policy_Table`
+Captures the **entire insurance policy lifecycle**, including:
+
+- Policy identifiers & status (Active, Lapsed, Closed)
+- Policy start date, purchase date, tenure, anniversary
+- Premium amount & payment frequency
+- Total premium obligation vs paid amount
+- Maturity amount, surrender value, cash value (ULIP)
+- Loan eligibility & allowed loan amount
+- Underwriting expenses
+- Claim reference mapping
+
+📌 **Business Value:**  
+Acts as the financial and operational backbone for revenue, profitability, risk, and investment analysis.
 
 ---
 
-## ▶️ How to Run This Project
+### 📐 Dimension Tables
 
-This section explains how to reproduce the complete end-to-end analytics workflow, from data preparation to SQL analysis and dashboard visualization.
+#### `DM_Customer_Detail_Table`
+- Customer identifiers and demographic attributes  
+- Enables customer segmentation and behavioral analysis  
 
----
+#### `DM_Insurance_Agent_Table`
+- Sales agent details and operating state  
+- Enables agent-level and state-level performance tracking  
 
-### 🔹 Step 1: Clone the Repository
-Clone the GitHub repository to your local system:
+#### `DM_Policy_Protection_Plan`
+- Policy product names mapped to product codes  
+- Enables product-level profitability and uptake analysis  
 
-```bash
-git clone https://github.com/your-username/sales-analytics-project.git
-cd sales-analytics-project
-```
+#### `DM_Policy_Type`
+- High-level policy categories (Term, ULIP, Whole Life, etc.)  
+- Enables policy mix and risk profiling  
 
----
+#### `DM_Regional_Manager`
+- Regional leadership mapping  
+- Enables mid-level performance accountability  
 
-### 🔹 Step 2: Python – Data Cleaning & Exploratory Data Analysis (EDA)
-
-1. Open **Jupyter Notebook** or **VS Code**
-2. Navigate to the `notebooks/` folder
-3. Open and run the `.ipynb` file to perform:
-   - Data cleaning
-   - Feature engineering
-   - Exploratory Data Analysis (EDA)
-4. This step generates the **final cleaned dataset** used for SQL and Power BI analysis
-
-**Output produced:**
-- Cleaned sales dataset exported to the `data/` folder (Excel/CSV)
+#### `DM_Zonal_Manager`
+- Zonal leadership mapping  
+- Enables executive-level oversight  
 
 ---
 
-### 🔹 Step 3: Load Data into PostgreSQL (SQL Analysis)
+## 🧠 Advanced Analytics & DAX Engineering
 
-1. Open **pgAdmin**
-2. Create a PostgreSQL database named:
+### 🔢 Financial Intelligence Metrics
+- **Total Annual Premium**
+- **Total Premium Amount**
+- **Total Premium Paid**
+- **Total Premium Payable**
+- **Maturity Amount (Rule-Based Return Matrix)**
+- **Profit / Gain**
+- **Annualized ROI (%)**
+- **CAGR (%)**
+
+### 📅 Time & Forecasting Intelligence
+- Dynamic tenure end date calculation
+- Maturity horizon buckets (5 / 10 / 15 / 20 years)
+- Forward-looking payment and liability analysis
+
+### ⚙️ Advanced DAX Techniques
+- `SWITCH(TRUE())` for business rule modeling
+- `VAR`-based optimization for performance & readability
+- `RELATED()` for dimension-based logic
+- Compounded growth using `POWER()`
+- Field Parameters for metric & dimension switching
+
+---
+
+## 🎛️ Advanced Power BI Features Used
+
+- ✅ **Row-Level Security (RLS)** for controlled data access  
+- ✅ **Field Parameters** for dynamic visuals  
+- ✅ **Bookmarks & Button-Based Navigation**  
+- ✅ **Drill-Through & Cross-Filtering**  
+- ✅ **Optimized Relationships (1:M, Single/Bi-Directional)**  
+- ✅ **Power Query (ETL & Data Cleaning)**  
+- ✅ **Automated Refresh–Ready Design**  
+
+---
+
+## 📊 Dashboard Pages
+
+### 🟦 1. Summary  
+![Summary](https://github.com/your-username/your-repo/blob/main/images/summary.png)
+
+### 🟦 2. Insurance Overview  
+![Insurance Overview](https://github.com/your-username/your-repo/blob/main/images/insurance_overview.png)
+
+### 🟦 3. Investment Value vs Maturity Value  
+![Investment vs Maturity](https://github.com/your-username/your-repo/blob/main/images/investment_vs_maturity.png)
+
+### 🟦 4. Annual Premium vs Protection Value  
+![Premium vs Protection](https://github.com/your-username/your-repo/blob/main/images/premium_vs_protection.png)
+
+### 🟦 5. Premium Analysis (5–20 Years)  
+![Premium Analysis](https://github.com/your-username/your-repo/blob/main/images/premium_analysis.png)
+
+### 🟦 6. Sales Hierarchy  
+![Sales Hierarchy](https://github.com/your-username/your-repo/blob/main/images/sales_hierarchy.png)
+
+---
+
+## 🧰 Technology Stack
+
+- **Microsoft Power BI**
+- **DAX (Advanced Financial Modeling)**
+- **Power Query (ETL)**
+- **Star Schema Data Modeling**
+- **Git & GitHub (Version Control & Portfolio)**
+
+---
+
+## 📁 Repository Structure
 
 ```text
-sales_analytics_db
+📦 Insurance-Analytics-PowerBI
+├── 📂 datasets
+│   ├── FCT_Insurance_Policy_Table.csv
+│   ├── DM_Customer_Detail_Table.csv
+│   ├── DM_Insurance_Agent_Table.csv
+│   ├── DM_Policy_Protection_Plan.csv
+│   ├── DM_Policy_Type.csv
+│   ├── DM_Regional_Manager.csv
+│   └── DM_Zonal_Manager.csv
+├── 📂 images
+│   ├── summary.png
+│   ├── insurance_overview.png
+│   ├── investment_vs_maturity.png
+│   ├── premium_vs_protection.png
+│   ├── premium_analysis.png
+│   ├── sales_hierarchy.png
+│   └── data_model.png
+├── 📂 documentation
+│   └── dax_notes.txt
+├── 📄 Insurance_Analytics.pbix
+└── 📄 README.md
 ```
 
-3. Create the required table schema in PostgreSQL
-4. Import the cleaned dataset from the `data/` folder into the database
-5. Validate that the data is loaded correctly:
+---
 
-```sql
-SELECT COUNT(*) FROM sales_data;
+## ▶️ How to Use This Project
+
+```
+# Clone the repository
+git clone https://github.com/your-username/Insurance-Analytics-PowerBI.git
+
+# Open the Power BI file
+Open Insurance_Analytics.pbix using Power BI Desktop
 ```
 
 ---
 
-### 🔹 Step 4: Execute SQL Business Queries
+## 📌 Key Takeaway
 
-1. Navigate to the `sql/` folder
-2. Open the SQL files using **pgAdmin**
-3. Run the queries sequentially
+This project is not just a dashboard — it is a business intelligence solution that:
 
-Each SQL file contains:
-- Clearly defined **business questions**
-- Well-documented **SQL solutions**
-- Use of **CTEs, window functions, ranking, and aggregations**
-- Comments explaining **why the query is used and how it helps the business**
-
-This step uncovers insights related to:
-- Profitability drivers
-- Margin leakage
-- Customer concentration risk
-- Channel dependency
-- Seasonal trends
-- Budget vs actual performance
-
----
-
-### 🔹 Step 5: Power BI Dashboard
-
-1. Open **Power BI Desktop**
-2. Navigate to the `powerbi/` folder
-3. Open the `.pbix` file
-4. Refresh the data connection if required
-5. Use slicers and filters to explore insights by:
-   - Region
-   - Product
-   - Channel
-   - Time period
-
-The dashboard enables **self-service analytics** for business stakeholders.
-
----
-
-## 🏁 Conclusion
-
-This project demonstrates a **real-world, end-to-end data analytics workflow** by integrating:
-
-- **Python** for data cleaning, feature engineering, and EDA  
-- **PostgreSQL (SQL)** for advanced, business-driven analysis  
-- **Power BI** for interactive visualization and reporting  
-
-The insights derived from this project help organizations improve pricing strategies, optimize product portfolios, reduce dependency risks, and make informed strategic decisions.
+ - Solves real insurance business problems
+ - Improves financial transparency
+ - Enables strategic and operational decision-making
 
 ---
 
 ## 👤 Author
 
-**Mohamed Sahad M**  
-Master’s in Statistics  
-Data Analytics | SQL | Power BI | Python  
-📍 India
-
----
-
-## 📂 Project Folder Structure
-
-```text
-sales-analytics-project/
-│
-├── Python/
-│   └── EDA_Regional_Sales_Analysis.ipynb
-│
-├── Sql/
-│   ├── sales_business_analysis.sql
-│   └── ETL(Table_creation).sql
-│
-├── Power BI/
-│   └── SALES REPORT.pbix
-│
-├── Data/
-│   ├── Sales_data(EDA Exported).csv
-│   └── Regional Sales Dataset.xlsx
-│
-├── PPT/
-│   └── Regional Sales Analysis.pptx
-│
-└── README.md
-```
-
+Mohamed Sahad M
+📍 Data Analytics | Business Intelligence | Power BI
+🔗 (LinkedIn & GitHub links can be added here)
