@@ -81,7 +81,7 @@ Introduced **hierarchical sales analytics** enabling drill-down analysis across:
 - Optimized for **performance, scalability, and analytical clarity**
 
 📷 *Data Model Diagram*  
-![Data Model](https://github.com/mohamedsahadm786/Insurance_Analytics/blob/main/images/data_model.png)
+![Data Model](https://github.com/mohamedsahadm786/Insurance_Analytics/blob/main/Images/data_model.png)
 
 ---
 
