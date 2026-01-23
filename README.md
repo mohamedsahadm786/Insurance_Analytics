@@ -81,7 +81,7 @@ Introduced **hierarchical sales analytics** enabling drill-down analysis across:
 - Optimized for **performance, scalability, and analytical clarity**
 
 📷 *Data Model Diagram*  
-![Data Model](https://github.com/your-username/your-repo/blob/main/images/data_model.png)
+![Data Model](https://github.com/mohamedsahadm786/Insurance_Analytics/blob/main/images/data_model.png)
 
 ---
 
@@ -175,22 +175,22 @@ Acts as the financial and operational backbone for revenue, profitability, risk,
 ## 📊 Dashboard Pages
 
 ### 🟦 1. Summary  
-![Summary](https://github.com/your-username/your-repo/blob/main/images/summary.png)
+![Summary](https://github.com/mohamedsahadm786/Insurance_Analytics/blob/main/Images/summary.png)
 
 ### 🟦 2. Insurance Overview  
-![Insurance Overview](https://github.com/your-username/your-repo/blob/main/images/insurance_overview.png)
+![Insurance Overview](https://github.com/mohamedsahadm786/Insurance_Analytics/blob/main/Images/insurance_overview.png)
 
 ### 🟦 3. Investment Value vs Maturity Value  
-![Investment vs Maturity](https://github.com/your-username/your-repo/blob/main/images/investment_vs_maturity.png)
+![Investment vs Maturity](https://github.com/mohamedsahadm786/Insurance_Analytics/blob/main/Images/investment_vs_maturity.png)
 
 ### 🟦 4. Annual Premium vs Protection Value  
-![Premium vs Protection](https://github.com/your-username/your-repo/blob/main/images/premium_vs_protection.png)
+![Premium vs Protection](https://github.com/mohamedsahadm786/Insurance_Analytics/blob/main/Images/premium_vs_protection.png)
 
 ### 🟦 5. Premium Analysis (5–20 Years)  
-![Premium Analysis](https://github.com/your-username/your-repo/blob/main/images/premium_analysis.png)
+![Premium Analysis](https://github.com/mohamedsahadm786/Insurance_Analytics/blob/main/Images/premium_analysis.png)
 
 ### 🟦 6. Sales Hierarchy  
-![Sales Hierarchy](https://github.com/your-username/your-repo/blob/main/images/sales_hierarchy.png)
+![Sales Hierarchy](https://github.com/mohamedsahadm786/Insurance_Analytics/blob/main/Images/sales_hierarchy.png)
 
 ---
 
@@ -257,5 +257,7 @@ This project is not just a dashboard — it is a business intelligence solution 
 ## 👤 Author
 
 Mohamed Sahad M
+
 📍 Data Analytics | Business Intelligence | Power BI
-🔗 (LinkedIn & GitHub links can be added here)
+
+🔗 (LinkedIn:- https://www.linkedin.com/in/mohamed-sahad-m/)
